@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investimentos</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-50 font-sans text-gray-800">
+
+    <header class="bg-white shadow-sm p-4 flex items-center gap-4">
+        <a href="../index.html" class="text-gray-600 hover:text-green-600 transition">
+            <i class="fa-solid fa-arrow-left text-xl"></i>
+        </a>
+        <h1 class="text-xl font-bold text-gray-900">Meus Investimentos</h1>
+    </header>
+
+    <main class="p-4 md:p-8 max-w-4xl mx-auto">
+        
+        <section class="bg-purple-600 p-6 rounded-xl shadow-sm text-white mb-8 flex justify-between items-center">
+            <div>
+                <p class="text-sm text-purple-200">Total Aplicado</p>
+                <p class="text-3xl font-bold">R$ 45.000,00</p>
+            </div>
+            <i class="fa-solid fa-chart-pie text-4xl text-purple-300"></i>
+        </section>
+
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            
+            <div class="bg-white p-4 rounded-xl shadow-sm border border-gray-100 flex flex-col gap-2">
+                <div class="flex justify-between items-center border-b pb-2">
+                    <p class="font-bold text-gray-800">CDB Banco do Brasil</p>
+                    <span class="bg-green-100 text-green-700 text-xs px-2 py-1 rounded-full font-bold">Pré-fixado</span>
+                </div>
+                <p class="text-sm text-gray-500">Vencimento: 15/11/2027</p>
+                <p class="text-xl font-bold text-purple-600 mt-2">R$ 15.000,00</p>
+            </div>
+
+            <div class="bg-white p-4 rounded-xl shadow-sm border border-gray-100 flex flex-col gap-2">
+                <div class="flex justify-between items-center border-b pb-2">
+                    <p class="font-bold text-gray-800">Tesouro IPCA+ 2035</p>
+                    <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded-full font-bold">Pós-fixado</span>
+                </div>
+                <p class="text-sm text-gray-500">Vencimento: 15/05/2035</p>
+                <p class="text-xl font-bold text-purple-600 mt-2">R$ 22.000,00</p>
+            </div>
+
+            <div class="bg-white p-4 rounded-xl shadow-sm border border-gray-100 flex flex-col gap-2">
+                <div class="flex justify-between items-center border-b pb-2">
+                    <p class="font-bold text-gray-800">LCI Itaú Agm</p>
+                    <span class="bg-purple-100 text-purple-700 text-xs px-2 py-1 rounded-full font-bold">Isento de IR</span>
+                </div>
+                <p class="text-sm text-gray-500">Vencimento: 10/04/2028</p>
+                <p class="text-xl font-bold text-purple-600 mt-2">R$ 8.000,00</p>
+            </div>
+
+        </section>
+    </main>
+</body>
+</html>

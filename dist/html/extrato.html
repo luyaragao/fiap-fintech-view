@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Extrato</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-50 font-sans text-gray-800">
+
+    <header class="bg-white shadow-sm p-4 flex items-center gap-4">
+        <a href="../index.html" class="text-gray-600 hover:text-blue-600 transition">
+            <i class="fa-solid fa-arrow-left text-xl"></i>
+        </a>
+        <h1 class="text-xl font-bold text-gray-900">Gerar Extrato Mensal</h1>
+    </header>
+
+    <main class="p-4 md:p-8 max-w-lg mx-auto mt-6">
+        
+        <form class="bg-white p-6 rounded-xl shadow-sm flex flex-col gap-5">
+            
+            <div class="flex flex-col gap-1">
+                <label for="data_inicial" class="text-sm font-semibold text-gray-600">Data Inicial</label>
+                <input type="date" id="data_inicial" required class="border border-gray-300 rounded-lg p-3 outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500">
+            </div>
+
+            <div class="flex flex-col gap-1">
+                <label for="data_final" class="text-sm font-semibold text-gray-600">Data Final</label>
+                <input type="date" id="data_final" required class="border border-gray-300 rounded-lg p-3 outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500">
+            </div>
+
+            <button type="button" class="mt-4 bg-gray-800 hover:bg-black text-white font-bold py-3 rounded-lg transition-colors flex items-center justify-center gap-2">
+                <i class="fa-solid fa-file-invoice"></i> Gerar Extrato
+            </button>
+            
+        </form>
+
+    </main>
+</body>
+</html>
